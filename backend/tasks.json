@@ -1,0 +1,60 @@
+[
+  {
+    "id": "184b088a-5fa1-48e4-a0c3-e240e6871c52",
+    "title": "i want to make an ml model",
+    "completed": false,
+    "created_at": "2025-08-16T23:20:07.122613",
+    "children": [
+      {
+        "id": "35c1ace7-85ca-42ea-b644-2e97738fb170",
+        "title": "Collect and preprocess data relevant to the problem you want to solve with your ML model.",
+        "completed": false,
+        "created_at": "2025-08-16T23:20:43.596948",
+        "children": []
+      },
+      {
+        "id": "36f276f9-a7f4-470a-b8f6-d46347900108",
+        "title": "Choose and train a suitable machine learning algorithm using the preprocessed data.",
+        "completed": false,
+        "created_at": "2025-08-16T23:20:43.596948",
+        "children": [
+          {
+            "id": "5a0a4d86-e37b-4981-895c-0ae1941179bd",
+            "title": "Select a suitable machine learning algorithm based on the problem type and preprocessed data characteristics.",
+            "completed": false,
+            "created_at": "2025-08-16T23:24:33.542365",
+            "children": []
+          },
+          {
+            "id": "692059af-0d19-4c56-b5ee-461e66802d7e",
+            "title": "Configure and implement the chosen algorithm using a suitable programming framework or library.",
+            "completed": false,
+            "created_at": "2025-08-16T23:24:33.542365",
+            "children": []
+          },
+          {
+            "id": "0063bf04-5851-447c-9a0f-eda664db2285",
+            "title": "Train the algorithm using the preprocessed data and evaluate its performance using relevant metrics and techniques.",
+            "completed": false,
+            "created_at": "2025-08-16T23:24:33.542365",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "ee4160b6-fe7a-426f-9b8b-f83b3fb1f12b",
+        "title": "Evaluate and deploy the trained model, making any necessary adjustments for optimal performance.",
+        "completed": false,
+        "created_at": "2025-08-16T23:20:43.596948",
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": "7967ef8e-6b7b-4247-a339-d68f86af8f0e",
+    "title": "",
+    "completed": false,
+    "created_at": "2025-08-16T23:31:52.503943",
+    "children": []
+  }
+]
